@@ -1,5 +1,9 @@
 Welcome to the ffsachiko wiki!
 
+<p align="center">
+  <img src="https://raw.github.com/wiki/almajiro/ffsachiko/images/ffsachiko.jpg">
+</p>
+
 ## Pages
 1. [Examples](https://github.com/almajiro/ffsachiko/wiki/Examples)
 2. [Get progress during convert](https://github.com/almajiro/ffsachiko/wiki/Get-progress-during-convert)
