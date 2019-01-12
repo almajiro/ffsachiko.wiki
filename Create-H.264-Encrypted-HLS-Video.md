@@ -1,6 +1,5 @@
 ```
 use Almajiro\FFSachiko\FFprobe;
-use Almajiro\FFSachiko\FFprobe\Parameters\LogLevel;
 use Almajiro\FFSachiko\FFprobe\Parameters\ShowStreams;
 
 use Almajiro\FFSachiko\FFmpeg;
