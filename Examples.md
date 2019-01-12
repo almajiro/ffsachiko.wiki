@@ -1,5 +1,3 @@
-Examples
-====
 ## Resize
 ```
 use Almajiro\FFSachiko\FFmpeg;
