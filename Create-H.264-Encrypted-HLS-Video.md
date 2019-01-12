@@ -15,8 +15,6 @@ use Almajiro\FFSachiko\FFmpeg\Parameters\Codecs\Audio as AudioCodec;
 use Almajiro\FFSachiko\FFmpeg\Parameters\VideoFilters;
 use Almajiro\FFSachiko\FFmpeg\Parameters\VideoFilters\Scale;
 use Almajiro\FFSachiko\FFmpeg\Parameters\AudioRate;
-use Almajiro\FFSachiko\FFmpeg\Parameters\Crf;
-use Almajiro\FFSachiko\FFmpeg\Parameters\TwoPass;
 use Almajiro\FFSachiko\FFmpeg\Parameters\Tag;
 use Almajiro\FFSachiko\FFmpeg\Parameters\Tags\Video as VideoTag;
 use Almajiro\FFSachiko\FFmpeg\Parameters\Hls\PlaylistType;
