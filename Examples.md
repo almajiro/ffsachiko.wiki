@@ -18,7 +18,7 @@ $file->addParameter(new Threads(4));
 // Declare new VideoFilters class
 $videoFilter = new VideoFilters();
 
-// Resize video size to 640x320 and add to VideoFilters
+// Resize video size to 640x320
 $videoFilter->addFilter(new Scale(640, 320));
 
 $file->addParameter($videoFilter);
